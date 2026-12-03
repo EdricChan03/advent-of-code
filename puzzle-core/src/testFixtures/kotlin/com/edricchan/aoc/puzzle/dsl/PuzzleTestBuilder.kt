@@ -3,8 +3,8 @@ package com.edricchan.aoc.puzzle.dsl
 
 import com.edricchan.aoc.puzzle.Puzzle
 import com.edricchan.aoc.puzzle.PuzzleMeta
-import com.edricchan.aoc.puzzle.ResourceLoader
 import com.edricchan.aoc.puzzle.PuzzleTestData
+import com.edricchan.aoc.puzzle.ResourceLoader
 import java.time.Year
 import kotlin.reflect.full.createInstance
 
@@ -27,7 +27,7 @@ class PuzzleTestBuilder(
     }
 
     fun <PartOneOutput, PartTwoOutput> puzzle(
-        day: Int,
+        day: Int = puzzle.day,
         puzzle: Puzzle<PartOneOutput, PartTwoOutput>,
         part1Ans: PartOneOutput,
         part2Ans: PartTwoOutput
